@@ -1,6 +1,6 @@
 plugins {
-    kotlin("jvm") version "2.4.21"
-    kotlin("plugin.serialization") version "2.4.21"
+    kotlin("jvm") version "2.5.0"
+    kotlin("plugin.serialization") version "2.5.0"
     id("application")
 }
 
@@ -11,20 +11,20 @@ repositories {
     maven(url = "https://jitpack.io")
 }
 
-val arrowCoreVersion = "2.3.0.1"
+val arrowCoreVersion = "2.4.0"
 val kafkaClientsVersion = "4.4.0"
-val kotestVersion = "6.2.7"
+val kotestVersion = "6.3.0"
 val kotliQueryVersion = "1.9.1"
-val kotlinVersion = "2.4.21"
-val ktorVersion = "3.6.2"
-val flywayVersion = "13.13.0"
+val kotlinVersion = "2.5.0"
+val ktorVersion = "3.6.3"
+val flywayVersion = "13.15.0"
 val hikariCPVersion = "7.1.0"
-val logbackVersion = "1.6.8"
+val logbackVersion = "1.6.10"
 val logstashLogbackEncoderVersion = "9.0"
-val lz4JavaVersion = "1.15.0"
-val mockOAuth2ServerVersion = "6.1.5"
-val mockServerVersion = "2.52.3"
-val nimbusJoseJwtVersion = "10.11"
+val lz4JavaVersion = "1.16.0"
+val mockOAuth2ServerVersion = "8.1.0"
+val mockServerVersion = "2.52.4"
+val nimbusJoseJwtVersion = "10.11.1"
 val postgresqlVersion = "42.7.15"
 val testcontainersVersion = "2.0.5"
 val veraPdfVersion = "1.30.4"
